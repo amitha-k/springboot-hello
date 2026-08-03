@@ -15,7 +15,7 @@ pipeline {
 
             steps {
 
-                git branch: 'main',
+                git branch: 'master',
                 url: 'https://github.com/amitha-k/springboot-hello.git'
 
             }
