@@ -51,19 +51,13 @@ pipeline {
         }
 
 
-        stage('Upload to JFrog') {
-
-            steps {
-
-                sh '''
-                jf rt upload \
-                target/*.jar \
-                springboot-local/
-                '''
-
-            }
-
-        }
+stage('Upload to JFrog') {
+    steps {
+        sh '''
+        jf rt upload target/*.jar springboot-local/ --server-id=artifactory
+        '''
+    }
+}
 
         stage('Deploy') {
 
