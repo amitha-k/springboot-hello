@@ -32,7 +32,7 @@ pipeline {
 
         }
 
-        stage('SonarQube Scan') {
+             stage('SonarQube Scan') {
 
             steps {
 
@@ -49,6 +49,7 @@ pipeline {
             }
 
         }
+
 
         stage('Upload to JFrog') {
 
